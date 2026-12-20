@@ -57,160 +57,194 @@
  "stride": 211,
  "clips": {
   "idle": {
-   "source": "CMU 137_28",
+   "source": "CMU 111_28",
    "mode": "loop",
    "loop": true,
+   "frames": 82,
+   "duration": 2.7333333333333334,
    "cycle": 0.0,
-   "plantedFootSpeed": 0.0415049326811582,
-   "frames": 150,
-   "duration": 5.0,
    "offset": 0
   },
-  "walk_slow": {
-   "source": "CMU 07_04",
-   "mode": "cycle",
+  "idle2": {
+   "source": "CMU 140_06",
+   "mode": "loop",
    "loop": true,
-   "cycle": 1.3359538169398977,
-   "actorCycle": 1.4803331148528358,
-   "plantedFootSpeed": 0.09098458920772066,
-   "frames": 42,
-   "duration": 1.4,
-   "speed": 0.9542527263856413,
-   "offset": 31650
+   "frames": 112,
+   "duration": 3.7333333333333334,
+   "cycle": 0.0,
+   "offset": 17302
   },
-  "walk": {
-   "source": "CMU 35_01",
-   "mode": "cycle",
+  "idle3": {
+   "source": "CMU 140_07",
+   "mode": "loop",
    "loop": true,
-   "cycle": 1.3160319258113358,
-   "actorCycle": 1.504709732315348,
-   "plantedFootSpeed": 0.1382903496376274,
-   "frames": 34,
-   "duration": 1.1333333333333333,
-   "speed": 1.1612046404217669,
-   "offset": 40512
-  },
-  "jog": {
-   "source": "CMU 16_35",
-   "mode": "cycle",
-   "loop": true,
-   "cycle": 2.0187578346733805,
-   "actorCycle": 2.2603658246062954,
-   "plantedFootSpeed": 0.38604545460443995,
-   "frames": 23,
-   "duration": 0.7666666666666667,
-   "speed": 2.633162393052235,
-   "offset": 47686
-  },
-  "run": {
-   "source": "CMU 09_01",
-   "mode": "cycle",
-   "loop": true,
-   "cycle": 2.137786292032966,
-   "actorCycle": 2.3854126701243774,
-   "plantedFootSpeed": 0.4169966803434446,
-   "frames": 19,
-   "duration": 0.6333333333333333,
-   "speed": 3.3754520400520516,
-   "offset": 52539
-  },
-  "carry": {
-   "source": "CMU 113_26",
-   "mode": "cycle",
-   "loop": true,
-   "cycle": 0.8083126285897939,
-   "actorCycle": 0.891050759557836,
-   "plantedFootSpeed": 0.1304116679757835,
-   "frames": 43,
-   "duration": 1.4333333333333333,
-   "speed": 0.5639390432021818,
-   "offset": 56548
-  },
-  "burden": {
-   "source": "CMU 17_08",
-   "mode": "cycle",
-   "loop": true,
-   "cycle": 0.6651034076158641,
-   "actorCycle": 0.773256963544192,
-   "plantedFootSpeed": 0.06668891800933265,
-   "frames": 40,
-   "duration": 1.3333333333333333,
-   "speed": 0.4988275557118981,
-   "offset": 65621
+   "frames": 99,
+   "duration": 3.3,
+   "cycle": 0.0,
+   "offset": 40934
   },
   "turn_l": {
    "source": "CMU 69_16",
-   "mode": "once",
-   "loop": false,
-   "frames": 48,
-   "duration": 1.6,
-   "offset": 74061
+   "mode": "loop",
+   "loop": true,
+   "frames": 51,
+   "duration": 1.7,
+   "cycle": 0.0,
+   "offset": 61823
   },
   "turn_r": {
    "source": "CMU 69_18",
-   "mode": "once",
-   "loop": false,
+   "mode": "loop",
+   "loop": true,
    "frames": 48,
    "duration": 1.6,
-   "offset": 84189
-  },
-  "punch": {
-   "source": "CMU 143_23",
-   "mode": "once",
-   "loop": false,
-   "frames": 27,
-   "duration": 0.9,
-   "offset": 94317
-  },
-  "punch_l": {
-   "source": "CMU 143_23",
-   "mode": "once",
-   "loop": false,
-   "frames": 27,
-   "duration": 0.9,
-   "offset": 100014
-  },
-  "kick": {
-   "source": "CMU 143_24",
-   "mode": "once",
-   "loop": false,
-   "frames": 33,
-   "duration": 1.1,
-   "offset": 105711
-  },
-  "slash": {
-   "source": "CMU 02_07",
-   "mode": "once",
-   "loop": false,
-   "frames": 29,
-   "duration": 0.9666666666666667,
-   "offset": 112674
+   "cycle": 0.0,
+   "offset": 72584
   },
   "guard": {
    "source": "CMU 13_17",
    "mode": "loop",
    "loop": true,
+   "frames": 36,
+   "duration": 1.2,
    "cycle": 0.0,
-   "plantedFootSpeed": 0.28721312780294217,
-   "frames": 60,
-   "duration": 2.0,
-   "offset": 118793
+   "offset": 82712
   },
-  "fall": {
-   "source": "CMU 90_16",
+  "walk_slow": {
+   "source": "CMU 07_04",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 43,
+   "duration": 1.4333333333333333,
+   "cycle": 1.32,
+   "speed": 0.9209302325581395,
+   "offset": 90308
+  },
+  "walk": {
+   "source": "CMU 35_01",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 33,
+   "duration": 1.1,
+   "cycle": 1.39,
+   "speed": 1.2636363636363634,
+   "offset": 99381
+  },
+  "march": {
+   "source": "CMU 111_13",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 36,
+   "duration": 1.2,
+   "cycle": 1.52,
+   "speed": 1.2666666666666666,
+   "offset": 106344
+  },
+  "jog": {
+   "source": "CMU 16_35",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 24,
+   "duration": 0.8,
+   "cycle": 2.06,
+   "speed": 2.575,
+   "offset": 113940
+  },
+  "run": {
+   "source": "CMU 127_06",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 19,
+   "duration": 0.6333333333333333,
+   "cycle": 2.4,
+   "speed": 3.789473684210526,
+   "offset": 119004
+  },
+  "sprint": {
+   "source": "CMU 104_48",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 22,
+   "duration": 0.7333333333333333,
+   "cycle": 3.08,
+   "speed": 4.2,
+   "offset": 123013
+  },
+  "carry": {
+   "source": "CMU 113_26",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 39,
+   "duration": 1.3,
+   "cycle": 1.26,
+   "speed": 0.9692307692307691,
+   "offset": 127655
+  },
+  "burden": {
+   "source": "CMU 17_08",
+   "mode": "cycle",
+   "loop": true,
+   "frames": 53,
+   "duration": 1.7666666666666666,
+   "cycle": 1.13,
+   "speed": 0.6396226415094339,
+   "offset": 135884
+  },
+  "punch": {
+   "source": "CMU 143_23",
    "mode": "once",
    "loop": false,
-   "frames": 96,
-   "duration": 3.2,
-   "offset": 131453
+   "frames": 20,
+   "duration": 0.6666666666666666,
+   "offset": 147067
+  },
+  "punch_l": {
+   "source": "CMU 143_23",
+   "mode": "once",
+   "loop": false,
+   "frames": 20,
+   "duration": 0.6666666666666666,
+   "offset": 151287
+  },
+  "kick": {
+   "source": "CMU 143_24",
+   "mode": "once",
+   "loop": false,
+   "frames": 28,
+   "duration": 0.9333333333333333,
+   "offset": 155507
+  },
+  "slash": {
+   "source": "CMU 02_07",
+   "mode": "once",
+   "loop": false,
+   "frames": 27,
+   "duration": 0.9,
+   "offset": 161415
+  },
+  "hit": {
+   "source": "CMU 90_18",
+   "mode": "once",
+   "loop": false,
+   "frames": 18,
+   "duration": 0.6,
+   "offset": 167112
   },
   "jump": {
    "source": "CMU 16_05",
    "mode": "once",
    "loop": false,
-   "frames": 45,
-   "duration": 1.5,
-   "offset": 151709
+   "frames": 54,
+   "duration": 1.8,
+   "offset": 170910
+  },
+  "fall": {
+   "source": "CMU 90_18",
+   "mode": "once",
+   "loop": false,
+   "frames": 52,
+   "duration": 1.7333333333333334,
+   "offset": 182304
   }
  }
 }
