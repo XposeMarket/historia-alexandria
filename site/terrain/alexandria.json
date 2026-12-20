@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "id": "alexandria",
+  "frame": "game",
+  "encoding": "int16le-decimetres",
+  "rowOrder": "north-to-south (row 0 = min z)",
+  "colOrder": "west-to-east (col 0 = min x)",
+  "rows": 400,
+  "cols": 400,
+  "cell": 30,
+  "gameBounds": {
+    "minX": -6000,
+    "maxX": 6000,
+    "minZ": -6000,
+    "maxZ": 6000
+  },
+  "latLonBounds": {
+    "south": 30.35521560268926,
+    "north": 32.04097637230753,
+    "west": 28.909095886582758,
+    "east": 30.87038201763784
+  },
+  "anchor": {
+    "lat": 31.19985,
+    "lon": 29.8956
+  },
+  "localRadius": 3000,
+  "yaw": 1.763,
+  "compressionFactor": 0.05,
+  "heightRangeDm": [
+    -60,
+    369
+  ],
+  "seaFloorDm": -60,
+  "cells": {
+    "land": 29079,
+    "sea": 76851,
+    "lake": 54070
+  },
+  "source": "Copernicus GLO-30 + SRTM 1-arcsec (skadi)",
+  "license": "Copernicus DEM GLO-30, © DLR/Airbus, free licence (SRTM fallback tiles: NASA/USGS public domain)",
+  "processing": "Surface model cleaned: 20th-percentile 5x5 footprint + 3x3 median to remove buildings. The ANCIENT coastline overrides the modern DEM: Great Harbour polygon = sea (-6 m), Pharos island polygon and Heptastadion corridor = land, other modern water north of the Lake Mareotis shore = sea (-6 m), south = lake (-1 m), land = max(0.5 m, filtered height). Shoreline polylines are estimates (world/geo.json).",
+  "generated": "2026-12-18"
+}

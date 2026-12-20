@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <link rel="icon" href="data:," />
+
+  <meta charset="utf-8" /><title>Historia · The Great Harbour, 48 BCE</title
+  ><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover"
+  /><style>
+    * {
+      touch-action: none;
+      user-select: none;
+    }
+    body {
+      margin: 0;
+      background: #241d19;
+      color: #fff;
+      overflow: hidden;
+    }
+    canvas {
+      display: block;
+    }
+    #tools {
+      position: fixed;
+      right: 16px;
+      top: 14px;
+      text-align: right;
+    }
+    button,
+    output {
+      border: none;
+      background: #231e19ad;
+      color: ivory;
+      font: 14px Georgia;
+      border-radius: 24px;
+      padding: 12px 16px;
+    }
+    button {
+      cursor: pointer;
+    }
+    #menu {
+      background: none;
+      font: 26px Georgia;
+      text-shadow: 0 1px 4px #222;
+      padding: 4px 10px;
+    }
+    output {
+      display: block;
+      margin-top: 8px;
+      white-space: pre-line;
+      line-height: 1.6;
+    }
+    #stick {
+      position: fixed;
+      bottom: 9%;
+      left: 8%;
+      border: 2px solid #fff7;
+      border-radius: 100%;
+      width: 96px;
+      height: 96px;
+      display: none;
+      background: #31251e22;
+      pointer-events: none;
+    }
+    #stick i {
+      position: absolute;
+      inset: 28px;
+      border-radius: 100%;
+      background: #fff7;
+    }
+    @media (pointer: coarse) and (max-width: 1000px) {
+      #stick {
+        display: block;
+      }
+    }
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-CR2IjOzZ.js"></script>
+
+  <body>
+    <div id="stick"><i></i></div>
+    <div id="tools">
+      <button id="menu" aria-label="Benchmark controls">⋯</button>
+      <section hidden>
+        <button id="time">Sun / moon</button> <button id="home">Reset</button>
+        <button id="run">Test 15s</button><output></output>
+      </section>
+    </div>
+  </body>
+</html>

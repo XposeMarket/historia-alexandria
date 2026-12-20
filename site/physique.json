@@ -1,0 +1,49 @@
+{
+ "targets": [
+  "heavy",
+  "thin",
+  "muscle",
+  "slight",
+  "old",
+  "belly",
+  "broad",
+  "narrow"
+ ],
+ "source": "MakeHuman 1.x targets (makehumancommunity/makehuman), CC0 1.0",
+ "layout": "per sex: float32 points[count*3] (game frame), then per target int16 deltas[count*3] * scale, then float32 bone head deltas[bones*3]",
+ "scale": 0.0001,
+ "sexes": {
+  "male": {
+   "count": 13380,
+   "bones": 52,
+   "offset": 0,
+   "peak": {
+    "heavy": 0.0242,
+    "thin": 0.0254,
+    "muscle": 0.0412,
+    "slight": 0.0437,
+    "old": 0.0999,
+    "belly": 0.0516,
+    "broad": 0.0542,
+    "narrow": 0.0387
+   },
+   "boneOffsets": []
+  },
+  "female": {
+   "count": 13380,
+   "bones": 52,
+   "offset": 807792,
+   "peak": {
+    "heavy": 0.0223,
+    "thin": 0.0299,
+    "muscle": 0.0286,
+    "slight": 0.0361,
+    "old": 0.0712,
+    "belly": 0.0344,
+    "broad": 0.0554,
+    "narrow": 0.0394
+   },
+   "boneOffsets": []
+  }
+ }
+}
